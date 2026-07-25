@@ -1,0 +1,14 @@
+ABT TITLE III COMPASS — DESKTOP TO GITHUB PAGES
+
+1. Download ABT_TitleIII_Compass_GitHub_Pages.zip.
+2. Extract the ZIP on your desktop.
+3. Open the extracted folder and test index.html in Chrome or Edge.
+4. Create a GitHub repository.
+5. Upload every extracted file — do not upload only the ZIP.
+6. Commit the files to the main branch.
+7. Go to Settings > Pages.
+8. Choose Deploy from a branch.
+9. Choose main and / (root), then Save.
+10. Share the GitHub Pages URL, not the repository file URL.
+
+Important: Review the embedded data before public publishing.
